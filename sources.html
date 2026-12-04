@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Археологические свидетельства и календарь — Архив Майя</title>
+    <meta
+      name="description"
+      content="Хроника угасания датированных каменных стел майя (731–909 н.э.), интерактивный конвертер Длинного счёта и аннотированная научная библиография."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="main.css" />
+    <script src="data.js" defer></script>
+    <script src="common.js" defer></script>
+    <script src="sources.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand-mark">Архив Майя</a>
+
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="/" class="nav-link">Хронология</a>
+          <a href="theories.html" class="nav-link">Гипотезы</a>
+          <a href="cities.html" class="nav-link">Города</a>
+          <a href="sources.html" class="nav-link is-active">Источники</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="/#timeline-section" class="btn-primary">К таймлайне</a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer">
+        <nav class="mobile-drawer-links" aria-label="Мобильная навигация">
+          <a href="/" class="nav-link">Хронология</a>
+          <a href="theories.html" class="nav-link">Гипотезы</a>
+          <a href="cities.html" class="nav-link">Города</a>
+          <a href="sources.html" class="nav-link is-active">Источники</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-masthead">
+        <div class="container">
+          <p class="editorial-kicker">
+            <span class="kicker-accent">Эпиграфика и палеоклимат</span>
+            <span aria-hidden="true">·</span>
+            <span>Научная база</span>
+          </p>
+          <h1 class="page-title">Как учёные датируют крах классической эпохи</h1>
+          <p class="page-lead">
+            Точная хронология упадка известна благодаря двум независимым методам: иероглифическим датам Длинного счёта на каменных стелах и изотопному анализу пещерных сталагмитов.
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="container">
+          <div class="cards-grid-2" style="margin-bottom: 3rem;">
+            <div class="converter-box">
+              <h2 class="section-heading" style="font-size: 1.625rem;">Угасание датированных стел (731–909 н.э.)</h2>
+              <p class="section-subcopy">
+                Число новых каменных монументов с календарными датами по 20-летним циклам (катунам). Терракотовым цветом отмечен период коллапса.
+              </p>
+              <div id="stelae-chart" class="stelae-chart" role="img" aria-label="Гистограмма числа датированных стел майя с 731 по 909 год нашей эры"></div>
+            </div>
+
+            <div class="converter-box">
+              <h2 class="section-heading" style="font-size: 1.625rem;">Конвертер Длинного счёта майя</h2>
+              <p class="section-subcopy">
+                Введите 5 разрядов даты майя (корреляция GMT 584 283) или выберите ключевую дату коллапса:
+              </p>
+
+              <div class="longcount-inputs">
+                <div class="lc-field">
+                  <label for="lc-baktun">Бактун</label>
+                  <input id="lc-baktun" type="number" min="0" max="13" value="10" />
+                </div>
+                <div class="lc-field">
+                  <label for="lc-katun">Катун</label>
+                  <input id="lc-katun" type="number" min="0" max="19" value="4" />
+                </div>
+                <div class="lc-field">
+                  <label for="lc-tun">Тун</label>
+                  <input id="lc-tun" type="number" min="0" max="19" value="0" />
+                </div>
+                <div class="lc-field">
+                  <label for="lc-uinal">Уиналь</label>
+                  <input id="lc-uinal" type="number" min="0" max="17" value="0" />
+                </div>
+                <div class="lc-field">
+                  <label for="lc-kin">Кин</label>
+                  <input id="lc-kin" type="number" min="0" max="19" value="0" />
+                </div>
+              </div>
+
+              <div class="hero-cta-row" style="margin-bottom: 1rem;">
+                <button type="button" class="card-open-btn tabular-nums" data-lc-preset="9.18.9.4.4">Паленке: 9.18.9.4.4</button>
+                <button type="button" class="card-open-btn tabular-nums" data-lc-preset="10.0.0.0.0">10-й Бактун: 10.0.0.0.0</button>
+                <button type="button" class="card-open-btn tabular-nums" data-lc-preset="10.4.0.0.0">Тонина: 10.4.0.0.0</button>
+              </div>
+
+              <div class="lc-result-box">
+                <p class="dossier-field-label">Григорианская дата</p>
+                <p id="lc-result-date" class="fact-item-value tabular-nums" style="margin-bottom: 0.25rem;"></p>
+                <p id="lc-result-note" class="fact-item-note"></p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 1.5rem;">
+            <h2 class="section-heading">Ключевые научные публикации</h2>
+            <p class="section-subcopy">
+              Исследования, на которых основаны даты и выводы данного архива.
+            </p>
+          </div>
+
+          <div id="sources-grid" class="cards-grid-3"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">Архив Майя — эпиграфика, палеоклиматология и научные источники.</p>
+        <div class="footer-links">
+          <a href="/">Хронология</a>
+          <a href="theories.html">Гипотезы</a>
+          <a href="cities.html">Города</a>
+          <a href="sources.html">Источники</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
