@@ -1,7 +1,3 @@
-/**
- * Интерактивная прокручиваемая таймлайна и всплывающие окна (досье событий).
- * Исключительно чистый Vanilla JS без сторонних библиотек.
- */
 (function () {
   const { TIMELINE_EVENTS } = window.MAYA_ARCHIVE;
   const { el, createResilientMedia, ModalController } = window.MAYA_UI;
@@ -224,7 +220,6 @@
     });
   });
 
-  // Кнопки горизонтальной прокрутки
   if (prevBtn) {
     prevBtn.addEventListener("click", function () {
       trackEl.scrollBy({ left: -392, behavior: "smooth" });
@@ -252,7 +247,6 @@
     });
   }
 
-  // Быстрый вызов ключевого досье (первая мегазасуха 820 г.) с кнопки в шапке / hero
   function openKeyCollapseDossier() {
     const droughtIdx = filteredEvents.findIndex(function (ev) {
       return ev.id === "first-megadrought-820";
@@ -301,7 +295,6 @@
     trackEl.scrollLeft = scrollLeftStart - walk * 1.2;
   });
 
-  // Предотвращаем случайный клик по карточке после протяжки мышью
   trackEl.addEventListener(
     "click",
     function (e) {
@@ -313,7 +306,6 @@
     true
   );
 
-  // Горизонтальная прокрутка колесом мыши с сохранением вертикального скролла на границах
   trackEl.addEventListener(
     "wheel",
     function (e) {

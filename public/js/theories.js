@@ -1,7 +1,3 @@
-/**
- * Динамическое отображение карточек гипотез, интерактивного симулятора
- * каскадного эффекта и всплывающего окна деталей на theories.html.
- */
 (function () {
   const { THEORIES } = window.MAYA_ARCHIVE;
   const { el, ModalController } = window.MAYA_UI;

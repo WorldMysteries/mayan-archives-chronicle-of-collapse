@@ -1,6 +1,3 @@
-/**
- * Общие утилиты навигации, доступного модального окна и безопасного создания DOM-элементов.
- */
 window.MAYA_UI = (function () {
   function el(tag, className, text) {
     const node = document.createElement(tag);

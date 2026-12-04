@@ -1,14 +1,10 @@
-/**
- * Структурированный архив исторических событий, гипотез, городов и источников
- * по коллапсу классической цивилизации майя (VIII–X века н. э.).
- */
 window.MAYA_ARCHIVE = (function () {
   const IMAGES = {
-    tikal: "/src/assets/images/maya_hero_tikal_1796366492801.jpg",
-    drought: "/src/assets/images/maya_drought_earth_1796366493362.jpg",
-    stela: "/src/assets/images/maya_carved_stela_1796366495665.jpg",
-    palenque: "/src/assets/images/maya_palenque_palace_1796366494958.jpg",
-    ceramics: "/src/assets/images/maya_ceramics_archive_1796366494433.jpg"
+    tikal: "/mayan-archives-chronicle-of-collapse/src/assets/images/maya_hero_tikal_1796366492801.jpg",
+    drought: "/mayan-archives-chronicle-of-collapse/src/assets/images/maya_drought_earth_1796366493362.jpg",
+    stela: "/mayan-archives-chronicle-of-collapse/src/assets/images/maya_carved_stela_1796366495665.jpg",
+    palenque: "/mayan-archives-chronicle-of-collapse/src/assets/images/maya_palenque_palace_1796366494958.jpg",
+    ceramics: "/mayan-archives-chronicle-of-collapse/src/assets/images/maya_ceramics_archive_1796366494433.jpg"
   };
 
   const TIMELINE_EVENTS = [

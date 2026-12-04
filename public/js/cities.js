@@ -1,6 +1,3 @@
-/**
- * Динамическое отображение каталога городов майя и модальных досье на cities.html.
- */
 (function () {
   const { CITIES } = window.MAYA_ARCHIVE;
   const { el, createResilientMedia, ModalController } = window.MAYA_UI;

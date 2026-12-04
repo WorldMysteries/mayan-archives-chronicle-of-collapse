@@ -1,7 +1,3 @@
-/**
- * График угасания датированных стел, конвертер Длинного счёта майя (GMT 584283)
- * и список научных публикаций на sources.html.
- */
 (function () {
   const { STELAE_CURVE, SOURCES } = window.MAYA_ARCHIVE;
   const { el } = window.MAYA_UI;
@@ -70,7 +66,6 @@
     });
   }
 
-  // Перевод Длинного счёта майя в григорианский/юлианский календарь по корреляции GMT (584283)
   function jdnToGregorian(jdn) {
     const a = jdn + 32044;
     const b = Math.floor((4 * a + 3) / 146097);
