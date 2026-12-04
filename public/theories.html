@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Гипотезы катастрофы — Архив Майя</title>
+    <meta
+      name="description"
+      content="Научные теории коллапса классической цивилизации майя: мегазасухи, обезлесение, междоусобные войны, кризис священных царей и модель каскадного эффекта."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/main.css" />
+    <script src="/js/data.js" defer></script>
+    <script src="/js/common.js" defer></script>
+    <script src="/js/theories.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-mark">Архив Майя</a>
+
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="/index.html" class="nav-link">Хронология</a>
+          <a href="/theories.html" class="nav-link is-active">Гипотезы</a>
+          <a href="/cities.html" class="nav-link">Города</a>
+          <a href="/sources.html" class="nav-link">Источники</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="/index.html#timeline-section" class="btn-primary">К таймлайне</a>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer">
+        <nav class="mobile-drawer-links" aria-label="Мобильная навигация">
+          <a href="/index.html" class="nav-link">Хронология</a>
+          <a href="/theories.html" class="nav-link is-active">Гипотезы</a>
+          <a href="/cities.html" class="nav-link">Города</a>
+          <a href="/sources.html" class="nav-link">Источники</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-masthead">
+        <div class="container">
+          <p class="editorial-kicker">
+            <span class="kicker-accent">Сравнительный анализ</span>
+            <span aria-hidden="true">·</span>
+            <span>Археология и палеоклиматология</span>
+          </p>
+          <h1 class="page-title">Почему ни одна причина не объясняет крах в одиночку</h1>
+          <p class="page-lead">
+            Ни засуха, ни войны сами по себе не уничтожали майя раньше. Учёные сходятся во мнении, что в VIII–IX веках сработал эффект домино: экологический предел совпал с климатическим сдвигом и политическим расколом.
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <div class="container">
+          <div class="cascade-panel">
+            <h2 class="section-heading">Модель каскадного эффекта</h2>
+            <p class="section-subcopy">
+              Включайте и отключайте ключевые факторы кризиса, чтобы оценить их совместное влияние на устойчивость классических политий.
+            </p>
+
+            <div class="cascade-grid">
+              <div id="cascade-factor-list" class="factor-toggle-list"></div>
+              <div class="cascade-output">
+                <p class="dossier-field-label">Исторический сценарий</p>
+                <h3 id="cascade-severity" class="dossier-card-title" style="margin-bottom: 0.75rem;"></h3>
+                <p id="cascade-description" class="dossier-card-text" style="margin-bottom: 0;"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="filter-toolbar">
+            <div class="segmented-group" role="tablist" aria-label="Фильтр научных гипотез">
+              <button type="button" class="filter-tab is-active" data-theory-filter="all">Все гипотезы</button>
+              <button type="button" class="filter-tab" data-theory-filter="natural">Природные факторы</button>
+              <button type="button" class="filter-tab" data-theory-filter="social">Социально-политические</button>
+            </div>
+          </div>
+
+          <div id="theories-grid" class="cards-grid-2"></div>
+        </div>
+      </section>
+    </main>
+
+    <div
+      id="theory-modal-backdrop"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="theory-modal-meta"
+    >
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <span id="theory-modal-meta" class="modal-header-meta">Досье гипотезы</span>
+          <button type="button" class="modal-close-btn" data-modal-close aria-label="Закрыть окно">
+            Закрыть ×
+          </button>
+        </div>
+        <div id="theory-modal-body" class="modal-body"></div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">Архив Майя — сравнительный разбор научных теорий коллапса.</p>
+        <div class="footer-links">
+          <a href="/index.html">Хронология</a>
+          <a href="/theories.html">Гипотезы</a>
+          <a href="/cities.html">Города</a>
+          <a href="/sources.html">Источники</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Архив Майя: Почему рухнула цивилизация — Интерактивная таймлайна</title>
+    <meta
+      name="description"
+      content="Интерактивное археологическое исследование причин упадка классической цивилизации майя: прокручиваемая хронология, всплывающие досье событий, научные гипотезы и атлас городов."
+    />
+    <meta property="og:title" content="Архив Майя: Хроника коллапса" />
+    <meta
+      property="og:description"
+      content="Прокручиваемая интерактивная таймлайна краха классической цивилизации майя (250–950 н.э.) на чистом HTML, CSS и JavaScript."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/main.css" />
+    <script src="/js/data.js" defer></script>
+    <script src="/js/common.js" defer></script>
+    <script src="/js/timeline.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/index.html" class="brand-mark">Архив Майя</a>
+
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="/index.html" class="nav-link is-active">Хронология</a>
+          <a href="/theories.html" class="nav-link">Гипотезы</a>
+          <a href="/cities.html" class="nav-link">Города</a>
+          <a href="/sources.html" class="nav-link">Источники</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="header-open-dossier-btn" class="btn-primary">
+            Открыть досье 820 г.
+          </button>
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="mobile-menu-btn"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer">
+        <nav class="mobile-drawer-links" aria-label="Мобильная навигация">
+          <a href="/index.html" class="nav-link is-active">Хронология</a>
+          <a href="/theories.html" class="nav-link">Гипотезы</a>
+          <a href="/cities.html" class="nav-link">Города</a>
+          <a href="/sources.html" class="nav-link">Источники</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="editorial-kicker">
+                <span class="kicker-accent">Археологическое расследование</span>
+                <span aria-hidden="true">·</span>
+                <span>Низменности Петен и Усумасинта</span>
+                <span aria-hidden="true">·</span>
+                <span class="tabular-nums">750–950 гг. н.э.</span>
+              </p>
+
+              <h1 class="hero-title">Почему рухнула цивилизация майя?</h1>
+
+              <p class="hero-deck">
+                Между VIII и X веками десятки каменных мегаполисов классических майя в тропических лесах Центральной Америки опустели. Это не было мгновенным исчезновением народа — наложение многолетних мегазасух, истощения почв, междоусобных войн и кризиса царской власти вызвало системный коллапс.
+              </p>
+
+              <div class="hero-cta-row">
+                <a href="#timeline-section" class="btn-primary">Исследовать таймлайну</a>
+                <button type="button" id="hero-open-dossier-btn" class="btn-secondary">
+                  Ключевое событие: мегазасуха 820 г.
+                </button>
+              </div>
+            </div>
+
+            <div class="hero-media-frame">
+              <img
+                src="/src/assets/images/maya_hero_tikal_1796366492801.jpg"
+                alt="Древние пирамиды Тикаля, возвышающиеся над туманным пологом тропического леса на рассвете"
+                referrerpolicy="no-referrer"
+              />
+              <div class="hero-media-caption">
+                Тикаль (Йаш-Мутуль), Гватемала. После 869 года возведение монументов здесь навсегда прекратилось, а население сократилось на 85–90%.
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-facts-strip" aria-label="Ключевые показатели кризиса">
+            <div>
+              <p class="fact-item-label">Хронологическое окно</p>
+              <p class="fact-item-value tabular-nums">750–950 н.э.</p>
+              <p class="fact-item-note">Постепенный распад с запада на восток</p>
+            </div>
+            <div>
+              <p class="fact-item-label">Осадки в период мегазасух</p>
+              <p class="fact-item-value tabular-nums">−40% … −50%</p>
+              <p class="fact-item-note">По данным сталагмита пещеры Йок-Балам</p>
+            </div>
+            <div>
+              <p class="fact-item-label">Последняя дата Длинного счёта</p>
+              <p class="fact-item-value tabular-nums">909 н.э.</p>
+              <p class="fact-item-note">Монумент 101 в Тонине (10.4.0.0.0)</p>
+            </div>
+            <div>
+              <p class="fact-item-label">Демографический сдвиг</p>
+              <p class="fact-item-value tabular-nums">До 90% оттока</p>
+              <p class="fact-item-note">Миграция из Петена на север Юкатана</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="timeline-section" class="timeline-section" aria-labelledby="timeline-heading">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <h2 id="timeline-heading" class="section-heading">Интерактивная хронология коллапса</h2>
+              <p class="section-subcopy">
+                Прокручивайте ленту событий мышью, стрелками или выбирайте дату на оси. Нажмите на любую карточку, чтобы открыть всплывающее археологическое досье.
+              </p>
+            </div>
+
+            <div class="scroll-controls">
+              <span id="timeline-counter" class="scroll-counter tabular-nums">1 / 11</span>
+              <button type="button" id="timeline-prev-btn" class="btn-secondary" aria-label="Прокрутить назад">
+                ← Назад
+              </button>
+              <button type="button" id="timeline-next-btn" class="btn-secondary" aria-label="Прокрутить вперёд">
+                Вперёд →
+              </button>
+            </div>
+          </div>
+
+          <div class="filter-toolbar">
+            <div class="segmented-group" role="tablist" aria-label="Фильтр событий по факторам">
+              <button type="button" class="filter-tab is-active" data-filter-cat="all">Все события</button>
+              <button type="button" class="filter-tab" data-filter-cat="climate">Климат и засухи</button>
+              <button type="button" class="filter-tab" data-filter-cat="war">Войны и политика</button>
+              <button type="button" class="filter-tab" data-filter-cat="culture">Культура и стелы</button>
+              <button type="button" class="filter-tab" data-filter-cat="epilogue">Эпилог</button>
+            </div>
+          </div>
+
+          <div id="timeline-axis-bar" class="timeline-axis-bar" aria-label="Быстрый переход по датам"></div>
+
+          <div class="timeline-progress-track" aria-hidden="true">
+            <div id="timeline-progress-fill" class="timeline-progress-fill"></div>
+          </div>
+
+          <div class="timeline-viewport">
+            <div id="timeline-track" class="timeline-track" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="synthesis-section">
+        <div class="container synthesis-grid">
+          <div class="editorial-prose">
+            <h2 class="section-heading">Не таинственное исчезновение, а системный перелом</h2>
+            <p>
+              Современная археология отказалась от романтического мифа о том, что майя якобы «внезапно исчезли в один день». Анализ сотен датированных каменных монументов, лидарной съёмки джунглей и палеоклиматических кернов показывает растянутый почти на два столетия каскадный кризис.
+            </p>
+            <p>
+              Первыми около 760–800 годов пали города речных бассейнов Петексбатун и Усумасинта, ослабленные затяжными войнами и эрозией почв. Затем, между 810 и 910 годами, серия многолетних мегазасух лишила воды города центрального Петена, обрушив авторитет «священных царей» (K'uhul Ajaw), чья власть держалась на ритуальном контроле дождей.
+            </p>
+            <blockquote class="pull-quote">
+              «Рухнула не нация майя — рухнула сверхсложная политическая и сакральная система классических городов-государств южных низменностей».
+              <cite>— Синтез современных исследований (D. Kennett, A. Demarest, N. Grube)</cite>
+            </blockquote>
+          </div>
+
+          <div>
+            <h2 class="section-heading">Разделы архива</h2>
+            <p class="section-subcopy" style="margin-bottom: 1.25rem;">
+              Изучите подробные материалы на тематических страницах проекта:
+            </p>
+            <div class="archive-index-list">
+              <a href="/theories.html" class="archive-index-link">
+                <div>
+                  <span class="archive-index-title">01. Гипотезы катастрофы</span>
+                  <span class="archive-index-desc">Сравнение 6 научных теорий и интерактивная модель каскадного эффекта</span>
+                </div>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="/cities.html" class="archive-index-link">
+                <div>
+                  <span class="archive-index-title">02. Атлас покинутых городов</span>
+                  <span class="archive-index-desc">Тикаль, Калакмуль, Паленке, Копан, Дос-Пилас и постклассическая Чичен-Ица</span>
+                </div>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="/sources.html" class="archive-index-link">
+                <div>
+                  <span class="archive-index-title">03. Свидетельства и календарь</span>
+                  <span class="archive-index-desc">График угасания стел, конвертер Длинного счёта майя и библиография</span>
+                </div>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Всплывающее окно (Modal Dossier) для каждого ключевого события -->
+    <div
+      id="event-modal-backdrop"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      aria-labelledby="modal-header-meta"
+    >
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <span id="modal-header-meta" class="modal-header-meta tabular-nums">Досье события</span>
+          <button type="button" class="modal-close-btn" data-modal-close aria-label="Закрыть окно">
+            Закрыть ×
+          </button>
+        </div>
+
+        <div id="modal-body-content" class="modal-body"></div>
+
+        <div class="modal-footer">
+          <button type="button" id="modal-prev-event" class="btn-secondary">← Предыдущее событие</button>
+          <button type="button" id="modal-next-event" class="btn-secondary">Следующее событие →</button>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">Архив Майя — историко-археологическое исследование на HTML, CSS и чистом JavaScript.</p>
+        <div class="footer-links">
+          <a href="/index.html">Хронология</a>
+          <a href="/theories.html">Гипотезы</a>
+          <a href="/cities.html">Города</a>
+          <a href="/sources.html">Источники</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
